@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Vidhi 💗</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #ffe6f2;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      color: #333;
+    }
+    .section {
+      display: none;
+      padding: 40px;
+    }
+    .active {
+      display: block;
+    }
+    .btn {
+      background: #ff4d88;
+      padding: 12px 25px;
+      border-radius: 25px;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 18px;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 400px;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Page 1 -->
+  <div id="page1" class="section active">
+    <h1>Hi Vidhi 💗</h1>
+    <p>I made something special for you...</p>
+    <button class="btn" onclick="goTo('page2')">Continue</button>
+  </div>
+
+  <!-- Page 2 -->
+  <div id="page2" class="section">
+    <h2>My dearest Vidhi 💗</h2>
+    <div class="card">
+      Every moment with you feels like a beautiful dream. You mean so much to me.
+    </div>
+    <button class="btn" onclick="goTo('page3')">Continue</button>
+  </div>
+
+  <!-- Page 3 -->
+  <div id="page3" class="section">
+    <h2>Some things I Want to tell you 💞</h2>
+
+    <div class="card">I love you Vidhi 💕</div>
+    <div class="card">You make everything feel lighter and warmer ✨</div>
+    <div class="card">Your laughter and expressions are my favourite 🌸</div>
+
+
+    <button class="btn" onclick="goTo('page3_5')">Continue</button>
+  </div>
+
+  <!-- ⭐ NEW INSERTED PAGE (Between Page 3 & Page 4) -->
+  <div id="page3_5" class="section">
+    <h2>💗 Special Songs For You 💗</h2>
+
+    <div class="card">
+      <h3>Tera chehra jab nazar aaye..."</em> — Adnan Sami 🎶</h3>
+      <audio controls>
+        <source src="WhatsApp Audio 2025-11-18 at 2.49.24 PM.mp3" type="audio/mp3" />
+      </audio>
+    </div>
+
+    <div class="card">
+      <h3>I wanna be yours..."</em> — Arctic Monkeys 🎵</h3>
+      <audio controls>
+        <source src="WhatsApp Audio 2025-11-18 at 2.50.35 PM.mp3" type="audio/mp3" />
+      </audio>
+    </div>
+
+    <button class="btn" onclick="goTo('page5')">Continue</button>
+  </div>
+
+  <!-- Page 5 (Final Page) -->
+  <div id="page5" class="section">
+    <h2>My sweetest Vidhi 💗</h2>
+    <div class="card">
+      You're my calm, my smile, and my favourite person.
+      <br><br>
+      And now... I want to send something special.
+    </div>
+
+    <button class="btn" onclick="sendKiss()">Send Virtual Kiss 💋</button>
+    <p id="kissMsg" style="margin-top:20px; font-size:22px; display:none;"></p>
+  </div>
+
+  <script>
+    function goTo(pageId) {
+      document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(pageId).classList.add('active');
+    }
+
+    function sendKiss() {
+      document.getElementById('kissMsg').style.display = 'block';
+      document.getElementById('kissMsg').innerHTML = "💋 A virtual kiss has been sent to Dev 💗";
+    }
+  </script>
+
+</body>
+</html>
